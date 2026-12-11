@@ -1,0 +1,147 @@
+
+/* 全局字体与颜色 */
+body {
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 16px;
+    color: #172b40;
+    background: #ffffff;
+}
+
+/* 顶部导航栏 */
+.navbar {
+    min-height: 65px;
+    background: #ffffff !important;
+    border-bottom: 1px solid #dbe7f2;
+}
+
+.navbar-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #10395e;
+}
+
+.navbar .nav-link {
+    font-size: 15px;
+    font-weight: 500;
+    color: #172b40;
+}
+
+.navbar .nav-link:hover {
+    color: #087ac1;
+}
+
+/* 左侧章节目录 */
+#quarto-sidebar {
+    background: #f2f7fc;
+    border-right: 1px solid #dbe7f2;
+    padding: 15px 12px;
+}
+
+.sidebar-title {
+    font-size: 21px;
+    font-weight: 700;
+    color: #10395e;
+    margin-bottom: 18px;
+}
+
+.sidebar-item-text {
+    font-size: 14px !important;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+.sidebar-item {
+    padding: 5px 0;
+}
+
+.sidebar-item a:hover {
+    color: #087ac1;
+}
+
+/* 首页蓝色横幅 */
+.cls-hero {
+    padding: 30px 32px;
+    min-height: 200px;
+    border-radius: 10px;
+    background:
+        linear-gradient(
+            90deg,
+            #103d68 0%,
+            #125681 50%,
+            #12568166 100%
+        ),
+        url('assets/protein.png')
+        right center / auto 100% no-repeat,
+        #125681;
+    color: white;
+}
+
+.cls-hero h1 {
+    color: white;
+    font-size: clamp(24px, 2.6vw, 38px);
+    font-weight: 700;
+    border: 0;
+    margin: 0 0 12px;
+}
+
+.cls-hero .english {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+.cls-hero p:last-child {
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+/* 正文标题 */
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #10395e;
+    margin-top: 28px;
+}
+
+/* 实践项目卡片 */
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.practice-tile {
+    background: #f5f9fd;
+    border: 1px solid #d6e5f4;
+    border-radius: 9px;
+    padding: 22px 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 3px 6px rgba(16, 57, 94, 0.06);
+    transition: 0.2s;
+}
+
+.practice-tile:hover {
+    background: #e9f3fc;
+    border-color: #75acd4;
+    transform: translateY(-2px);
+}
+
+.practice-tile p {
+    margin: 0;
+}
+
+/* 小屏幕适配 */
+@media (max-width: 768px) {
+    .practice-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cls-hero {
+        padding: 24px 18px;
+    }
+
+    .cls-hero .english {
+        font-size: 16px;
+    }
+}

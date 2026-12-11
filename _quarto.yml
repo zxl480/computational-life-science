@@ -1,0 +1,76 @@
+
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "计算生命科学 · 动手学习"
+  description: "Computational Life Science · Hands-on Learning"
+
+  search:
+    location: navbar
+    type: textbox
+
+  navbar:
+    background: white
+    foreground: "#102d50"
+    pinned: true
+    left:
+      - href: index.qmd
+        text: 首页
+      - href: practice.qmd
+        text: 实践项目
+      - href: code.qmd
+        text: 代码资源
+      - href: guide.qmd
+        text: 学习指南
+      - href: about.qmd
+        text: 关于
+
+  sidebar:
+    style: docked
+    title: "目录"
+    background: "#f2f6fb"
+    alignment: left
+    collapse-level: 1
+    contents:
+      - href: index.qmd
+        text: 首页
+      - href: chapter01.qmd
+        text: "01 科学计算与 Python 基础"
+      - href: chapter02.qmd
+        text: "02 数学物理基础"
+      - href: chapter03.qmd
+        text: "03 生物数据基础"
+      - href: chapter04.qmd
+        text: "04 蛋白质序列语言模型"
+      - href: chapter05.qmd
+        text: "05 生命科学 AI 建模与应用框架"
+      - href: chapter06.qmd
+        text: "06 从序列到三维结构：AI 结构预测"
+      - href: chapter07.qmd
+        text: "07 分子相互作用与分子对接"
+      - href: chapter08.qmd
+        text: "08 分子动力学模拟"
+      - href: chapter09.qmd
+        text: "09 计算指导的分子改造与设计"
+      - href: chapter10.qmd
+        text: "10 计算指导的药物筛选与设计"
+      - href: chapter11.qmd
+        text: "11 生命介观与界面体系的计算"
+      - href: chapter12.qmd
+        text: "12 人工智能与细胞研究"
+
+lang: zh
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    fontsize: 16px
+    grid:
+      sidebar-width: 320px
+      body-width: 1200px
+      margin-width: 0px
+      gutter-width: 24px

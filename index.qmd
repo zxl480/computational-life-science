@@ -1,0 +1,68 @@
+
+---
+title: "计算生命科学 · 动手学习"
+title-block-style: none
+toc: false
+page-layout: article
+sidebar: true
+---
+
+```{=html}
+<style>
+#title-block-header {
+    display: none !important;
+}
+</style>
+
+<section class="cls-hero">
+    <h1>计算生命科学 · 动手学习</h1>
+    <p class="english">Computational Life Science · Hands-on Learning</p>
+    <p>面向生命科学的计算方法与实践应用</p>
+</section>
+```
+
+## 关于本项目
+
+面向生命科学学习者与科研人员，融合科学计算、分子模拟、生物信息学与人工智能方法，构建理论与实践相结合的开放学习平台。
+
+本网站正在建设中，章节将陆续开放。
+
+## 计算实践
+
+::: {.practice-grid}
+
+::: {.practice-tile}
+分子动力学模拟
+:::
+
+::: {.practice-tile}
+分子对接
+:::
+
+::: {.practice-tile}
+深度学习建模
+:::
+
+::: {.practice-tile}
+蛋白质语言模型
+:::
+
+::: {.practice-tile}
+DiffDock 对接
+:::
+
+::: {.practice-tile}
+迷你结合蛋白设计
+:::
+
+::: {.practice-tile}
+热稳定性改造
+:::
+
+::: {.practice-tile}
+构象偏好设计
+:::
+
+:::
+
+[查看实践项目](practice.qmd)
